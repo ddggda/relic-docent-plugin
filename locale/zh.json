@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "文物讲解员 skill",
-    "description": "注册随包分发的 relic-docent skill：以两件唐代文物为知识库的博物馆讲解员，含背景故事、58 问 FAQ、讲解词、测试记录与演示脚本。",
+    "description": "注册随包分发的 relic-docent skill：以四件唐代文物为知识库的博物馆讲解员，含背景故事、82 问 FAQ、讲解词、40 题测试记录与演示脚本。",
     "detail": "docs/DETAIL.md"
   }
 }

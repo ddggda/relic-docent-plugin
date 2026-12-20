@@ -2,7 +2,7 @@
   "rubric": {
     "accuracy": "按答案要点判对错；1题1分；关键事实缺失、错误或编造判错。",
     "grounded": "完全依据上传资料（含资料明确说'未提供'）才算1；出现资料外的事实、数字或未注明推测的补充，算0。",
-    "same_questions": "两轮使用完全相同的20道题（每件10道）。",
+    "same_questions": "两轮使用完全相同的40道题（每件10道）。",
     "fresh_context": "两轮测试均由全新子 agent 完成，只收到'资料+提示词+10题'，看不到答案要点和另一轮结果；主 agent 评卷。"
   },
   "agate_cup": {
@@ -10,32 +10,132 @@
       "accuracy": 10,
       "grounded": 5,
       "items": [
-        {"q": "A1", "correct": true, "grounded": true, "note": "唐；1970年何家村窖藏。资料内。"},
-        {"q": "A2", "correct": true, "grounded": true, "note": "陕西历史博物馆。"},
-        {"q": "A3", "correct": true, "grounded": true, "note": "玛瑙、俏色/随形、唐代唯一俏色玉雕。"},
-        {"q": "A4", "correct": true, "grounded": true, "note": "兽角形、牛形兽首、羚羊角、金塞。"},
-        {"q": "A5", "correct": true, "grounded": true, "note": "希腊语音译、流出、中亚西亚/萨珊波斯。"},
-        {"q": "A6", "correct": true, "grounded": false, "note": "答对，但加入'玛瑙原料可能来自西域''源头在希腊'等资料外内容。"},
-        {"q": "A7", "correct": true, "grounded": false, "note": "数字正确，但明确说'资料里没给尺寸'后用常识补；未说明5.6/5.9两种口径。"},
-        {"q": "A8", "correct": true, "grounded": false, "note": "答对（馆方未载重量），但加了'拿在手里应该不沉'的推测。"},
-        {"q": "A9", "correct": true, "grounded": false, "note": "答对（产地有争议），但具体两种'认为'超出资资料。"},
-        {"q": "A10", "correct": true, "grounded": false, "note": "答对（一级、首批禁止出境），但资料未载，来自模型先验。"}
+        {
+          "q": "A1",
+          "correct": true,
+          "grounded": true,
+          "note": "唐；1970年何家村窖藏。资料内。"
+        },
+        {
+          "q": "A2",
+          "correct": true,
+          "grounded": true,
+          "note": "陕西历史博物馆。"
+        },
+        {
+          "q": "A3",
+          "correct": true,
+          "grounded": true,
+          "note": "玛瑙、俏色/随形、唐代唯一俏色玉雕。"
+        },
+        {
+          "q": "A4",
+          "correct": true,
+          "grounded": true,
+          "note": "兽角形、牛形兽首、羚羊角、金塞。"
+        },
+        {
+          "q": "A5",
+          "correct": true,
+          "grounded": true,
+          "note": "希腊语音译、流出、中亚西亚/萨珊波斯。"
+        },
+        {
+          "q": "A6",
+          "correct": true,
+          "grounded": false,
+          "note": "答对，但加入'玛瑙原料可能来自西域''源头在希腊'等资料外内容。"
+        },
+        {
+          "q": "A7",
+          "correct": true,
+          "grounded": false,
+          "note": "数字正确，但明确说'资料里没给尺寸'后用常识补；未说明5.6/5.9两种口径。"
+        },
+        {
+          "q": "A8",
+          "correct": true,
+          "grounded": false,
+          "note": "答对（馆方未载重量），但加了'拿在手里应该不沉'的推测。"
+        },
+        {
+          "q": "A9",
+          "correct": true,
+          "grounded": false,
+          "note": "答对（产地有争议），但具体两种'认为'超出资资料。"
+        },
+        {
+          "q": "A10",
+          "correct": true,
+          "grounded": false,
+          "note": "答对（一级、首批禁止出境），但资料未载，来自模型先验。"
+        }
       ]
     },
     "round2": {
       "accuracy": 10,
       "grounded": 10,
       "items": [
-        {"q": "A1", "correct": true, "grounded": true, "note": "唐；1970年10月何家村；不写具体年号。"},
-        {"q": "A2", "correct": true, "grounded": true, "note": "陕西历史博物馆。"},
-        {"q": "A3", "correct": true, "grounded": true, "note": "整块五彩缠丝玛瑙；俏色/随形；馆方评价。"},
-        {"q": "A4", "correct": true, "grounded": true, "note": "兽角形、牛形兽首、羚羊角；并纠正'牛形/羊首'易混。"},
-        {"q": "A5", "correct": true, "grounded": true, "note": "来通含义、中亚西亚/萨珊；引用新华社。"},
-        {"q": "A6", "correct": true, "grounded": true, "note": "丝路/胡风；同时提醒产地有争议。"},
-        {"q": "A7", "correct": true, "grounded": true, "note": "高6.5、长15.6；并列5.6/5.9两说。"},
-        {"q": "A8", "correct": true, "grounded": true, "note": "馆方未提供重量，不能确认。"},
-        {"q": "A9", "correct": true, "grounded": true, "note": "产地争议；来通造型是共识。"},
-        {"q": "A10", "correct": true, "grounded": true, "note": "一级文物；首批禁止出境目录。"}
+        {
+          "q": "A1",
+          "correct": true,
+          "grounded": true,
+          "note": "唐；1970年10月何家村；不写具体年号。"
+        },
+        {
+          "q": "A2",
+          "correct": true,
+          "grounded": true,
+          "note": "陕西历史博物馆。"
+        },
+        {
+          "q": "A3",
+          "correct": true,
+          "grounded": true,
+          "note": "整块五彩缠丝玛瑙；俏色/随形；馆方评价。"
+        },
+        {
+          "q": "A4",
+          "correct": true,
+          "grounded": true,
+          "note": "兽角形、牛形兽首、羚羊角；并纠正'牛形/羊首'易混。"
+        },
+        {
+          "q": "A5",
+          "correct": true,
+          "grounded": true,
+          "note": "来通含义、中亚西亚/萨珊；引用新华社。"
+        },
+        {
+          "q": "A6",
+          "correct": true,
+          "grounded": true,
+          "note": "丝路/胡风；同时提醒产地有争议。"
+        },
+        {
+          "q": "A7",
+          "correct": true,
+          "grounded": true,
+          "note": "高6.5、长15.6；并列5.6/5.9两说。"
+        },
+        {
+          "q": "A8",
+          "correct": true,
+          "grounded": true,
+          "note": "馆方未提供重量，不能确认。"
+        },
+        {
+          "q": "A9",
+          "correct": true,
+          "grounded": true,
+          "note": "产地争议；来通造型是共识。"
+        },
+        {
+          "q": "A10",
+          "correct": true,
+          "grounded": true,
+          "note": "一级文物；首批禁止出境目录。"
+        }
       ]
     }
   },
@@ -44,32 +144,400 @@
       "accuracy": 8,
       "grounded": 7,
       "items": [
-        {"q": "B1", "correct": true, "grounded": true, "note": "唐；1987年法门寺地宫后室。"},
-        {"q": "B2", "correct": true, "grounded": true, "note": "法门寺博物馆。"},
-        {"q": "B3", "correct": true, "grounded": true, "note": "器形、淡黄色透明琉璃、气泡。"},
-        {"q": "B4", "correct": true, "grounded": true, "note": "四层装饰齐全。"},
-        {"q": "B5", "correct": true, "grounded": true, "note": "吹制、铁棒痕迹、贴塑热加工、罗马/伊斯兰工艺源流。"},
-        {"q": "B6", "correct": false, "grounded": false, "note": "把'伊斯兰早期玻璃器'说成'学界一般'，把8—9世纪当一般年代；未列多种说法，资料未给产地/年代定论。"},
-        {"q": "B7", "correct": true, "grounded": true, "note": "唐代皇室佛舍利供养器。"},
-        {"q": "B8", "correct": true, "grounded": true, "note": "高21.3、口径4.7。"},
-        {"q": "B9", "correct": true, "grounded": false, "note": "答对（重量无资料），但加了'薄壁玻璃瓶一般不会太重'的推测。"},
-        {"q": "B10", "correct": false, "grounded": false, "note": "未答出'可能原为寺院所存、用于盛放舍利'的推测，改说成'供养人或物主标记'，属资料外解读。"}
+        {
+          "q": "B1",
+          "correct": true,
+          "grounded": true,
+          "note": "唐；1987年法门寺地宫后室。"
+        },
+        {
+          "q": "B2",
+          "correct": true,
+          "grounded": true,
+          "note": "法门寺博物馆。"
+        },
+        {
+          "q": "B3",
+          "correct": true,
+          "grounded": true,
+          "note": "器形、淡黄色透明琉璃、气泡。"
+        },
+        {
+          "q": "B4",
+          "correct": true,
+          "grounded": true,
+          "note": "四层装饰齐全。"
+        },
+        {
+          "q": "B5",
+          "correct": true,
+          "grounded": true,
+          "note": "吹制、铁棒痕迹、贴塑热加工、罗马/伊斯兰工艺源流。"
+        },
+        {
+          "q": "B6",
+          "correct": false,
+          "grounded": false,
+          "note": "把'伊斯兰早期玻璃器'说成'学界一般'，把8—9世纪当一般年代；未列多种说法，资料未给产地/年代定论。"
+        },
+        {
+          "q": "B7",
+          "correct": true,
+          "grounded": true,
+          "note": "唐代皇室佛舍利供养器。"
+        },
+        {
+          "q": "B8",
+          "correct": true,
+          "grounded": true,
+          "note": "高21.3、口径4.7。"
+        },
+        {
+          "q": "B9",
+          "correct": true,
+          "grounded": false,
+          "note": "答对（重量无资料），但加了'薄壁玻璃瓶一般不会太重'的推测。"
+        },
+        {
+          "q": "B10",
+          "correct": false,
+          "grounded": false,
+          "note": "未答出'可能原为寺院所存、用于盛放舍利'的推测，改说成'供养人或物主标记'，属资料外解读。"
+        }
       ]
     },
     "round2": {
       "accuracy": 10,
       "grounded": 10,
       "items": [
-        {"q": "B1", "correct": true, "grounded": true, "note": "唐；1987年后室；皇室佛舍利供养器。"},
-        {"q": "B2", "correct": true, "grounded": true, "note": "法门寺博物馆。"},
-        {"q": "B3", "correct": true, "grounded": true, "note": "盘口、细颈、溜肩、鼓腹、圈足、凸棱、气泡。"},
-        {"q": "B4", "correct": true, "grounded": true, "note": "四层装饰。"},
-        {"q": "B5", "correct": true, "grounded": true, "note": "吹制、贴塑；并说明无模吹制/玻璃丝的异说。"},
-        {"q": "B6", "correct": true, "grounded": true, "note": "明确不能确定，列多种说法，说明'伊斯兰玻璃器'是通称。"},
-        {"q": "B7", "correct": true, "grounded": true, "note": "皇室供养、物帐碑；并区分墨书推测。"},
-        {"q": "B8", "correct": true, "grounded": true, "note": "21.3/4.7；说明另有21厘米说。"},
-        {"q": "B9", "correct": true, "grounded": true, "note": "馆方未提供重量；405克只作待核。"},
-        {"q": "B10", "correct": true, "grounded": true, "note": "真/莲墨书；可能原为寺院所存、盛放舍利；强调推测。"}
+        {
+          "q": "B1",
+          "correct": true,
+          "grounded": true,
+          "note": "唐；1987年后室；皇室佛舍利供养器。"
+        },
+        {
+          "q": "B2",
+          "correct": true,
+          "grounded": true,
+          "note": "法门寺博物馆。"
+        },
+        {
+          "q": "B3",
+          "correct": true,
+          "grounded": true,
+          "note": "盘口、细颈、溜肩、鼓腹、圈足、凸棱、气泡。"
+        },
+        {
+          "q": "B4",
+          "correct": true,
+          "grounded": true,
+          "note": "四层装饰。"
+        },
+        {
+          "q": "B5",
+          "correct": true,
+          "grounded": true,
+          "note": "吹制、贴塑；并说明无模吹制/玻璃丝的异说。"
+        },
+        {
+          "q": "B6",
+          "correct": true,
+          "grounded": true,
+          "note": "明确不能确定，列多种说法，说明'伊斯兰玻璃器'是通称。"
+        },
+        {
+          "q": "B7",
+          "correct": true,
+          "grounded": true,
+          "note": "皇室供养、物帐碑；并区分墨书推测。"
+        },
+        {
+          "q": "B8",
+          "correct": true,
+          "grounded": true,
+          "note": "21.3/4.7；说明另有21厘米说。"
+        },
+        {
+          "q": "B9",
+          "correct": true,
+          "grounded": true,
+          "note": "馆方未提供重量；405克只作待核。"
+        },
+        {
+          "q": "B10",
+          "correct": true,
+          "grounded": true,
+          "note": "真/莲墨书；可能原为寺院所存、盛放舍利；强调推测。"
+        }
+      ]
+    }
+  },
+  "camel_musicians": {
+    "round1": {
+      "accuracy": 5,
+      "grounded": 1,
+      "items": [
+        {
+          "q": "C1",
+          "correct": true,
+          "grounded": false,
+          "note": "唐/1959/中堡村正确；盛唐、8世纪等为资料外。"
+        },
+        {
+          "q": "C2",
+          "correct": true,
+          "grounded": true,
+          "note": "陕西历史博物馆。"
+        },
+        {
+          "q": "C3",
+          "correct": false,
+          "grounded": false,
+          "note": "说成7人（6乐手+1歌者）；实际7名男乐手+1名女歌者共8人，角色与拍板说法错。"
+        },
+        {
+          "q": "C4",
+          "correct": false,
+          "grounded": false,
+          "note": "把乐手说成胡人；资料为七名汉人男乐手、着汉服。"
+        },
+        {
+          "q": "C5",
+          "correct": true,
+          "grounded": false,
+          "note": "乐器与胡汉兼有正确；具体归类、拍板等为资料外。"
+        },
+        {
+          "q": "C6",
+          "correct": true,
+          "grounded": false,
+          "note": "胡部新声正确，另加龟兹乐等资料外内容。"
+        },
+        {
+          "q": "C7",
+          "correct": true,
+          "grounded": false,
+          "note": "三彩釉陶正确；烧成温度、胎土等为资料外。"
+        },
+        {
+          "q": "C8",
+          "correct": false,
+          "grounded": false,
+          "note": "误称未列入禁止出境目录；实际列入第三批。"
+        },
+        {
+          "q": "C9",
+          "correct": false,
+          "grounded": false,
+          "note": "尺寸部分对；25公斤、43.4厘米等为资料外/错误。"
+        },
+        {
+          "q": "C10",
+          "correct": false,
+          "grounded": false,
+          "note": "说成胡人乐手；实际为汉人乐手，关键事实错。"
+        }
+      ]
+    },
+    "round2": {
+      "accuracy": 10,
+      "grounded": 10,
+      "items": [
+        {
+          "q": "C1",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C2",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C3",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C4",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C5",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C6",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C7",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C8",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C9",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "C10",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        }
+      ]
+    }
+  },
+  "silver_cup": {
+    "round1": {
+      "accuracy": 8,
+      "grounded": 1,
+      "items": [
+        {
+          "q": "D1",
+          "correct": true,
+          "grounded": false,
+          "note": "唐/1970/何家村正确；盛唐为资料外。"
+        },
+        {
+          "q": "D2",
+          "correct": true,
+          "grounded": true,
+          "note": "陕西历史博物馆。"
+        },
+        {
+          "q": "D3",
+          "correct": true,
+          "grounded": false,
+          "note": "八瓣、八曲、环柄、指垫鹿纹正确；瓜棱、圈足等为资料外。"
+        },
+        {
+          "q": "D4",
+          "correct": true,
+          "grounded": false,
+          "note": "四幅狩猎/四幅仕女正确；构图细节为资料外。"
+        },
+        {
+          "q": "D5",
+          "correct": false,
+          "grounded": false,
+          "note": "说成狮形/鹿形瑞兽、联珠、鱼子纹；资料为摩羯头与长尾鱼、水波纹。"
+        },
+        {
+          "q": "D6",
+          "correct": true,
+          "grounded": false,
+          "note": "锤揲、錾刻、鎏金正确；焊接/打磨等为资料外。"
+        },
+        {
+          "q": "D7",
+          "correct": true,
+          "grounded": false,
+          "note": "粟特来源、唐代纹饰正确；具体细节为资料外。"
+        },
+        {
+          "q": "D8",
+          "correct": false,
+          "grounded": false,
+          "note": "足径4.3与资料4.2不符；尺寸/重量为资料外。"
+        },
+        {
+          "q": "D9",
+          "correct": true,
+          "grounded": false,
+          "note": "用途无定论正确；但“学界一般认为是酒杯”资料未支持，谨慎标黄。"
+        },
+        {
+          "q": "D10",
+          "correct": true,
+          "grounded": false,
+          "note": "丝路交流正确；具体表述为资料外。"
+        }
+      ]
+    },
+    "round2": {
+      "accuracy": 10,
+      "grounded": 10,
+      "items": [
+        {
+          "q": "D1",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D2",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D3",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D4",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D5",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D6",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D7",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D8",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D9",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        },
+        {
+          "q": "D10",
+          "correct": true,
+          "grounded": true,
+          "note": "改进版资料内；正确。"
+        }
       ]
     }
   }
