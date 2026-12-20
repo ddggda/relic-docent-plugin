@@ -1,0 +1,3 @@
+- insert:
+    - id: relic-docent-plugin
+      name: '@local/relic-docent-plugin'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Relic docent skill",
+    "description": "Registers the bundled relic-docent skill: a museum docent for two Tang-dynasty artifacts, with background stories, 58 visitor FAQs, narratives, test records, and demo scripts.",
+    "detail": "docs/DETAIL.md"
+  }
+}
